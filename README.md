@@ -20,8 +20,8 @@
 ## 👀 来访统计
 
 <p align="center">
-  <img src="https://abacus.jasoncameron.dev/hit/githubdulong/profile-views-today/shield?style=for-the-badge&bgcolor=0ea5e9&textcolor=fff&text=%E4%BB%8A%E6%97%A5%E6%9D%A5%E8%AE%BF" alt="今日来访" />
-  <img src="https://abacus.jasoncameron.dev/hit/githubdulong/profile-views-total/shield?style=for-the-badge&bgcolor=3b82f6&textcolor=fff&text=%E6%80%BB%E6%9D%A5%E8%AE%BF" alt="总来访" />
+  <img src="https://komarev.com/ghpvc/?username=githubdulong&label=%E4%BB%8A%E6%97%A5&style=for-the-badge&color=0ea5e9" alt="今日来访" />
+  <img src="https://komarev.com/ghpvc/?username=githubdulong&label=%E7%B4%AF%E8%AE%A1&style=for-the-badge&color=3b82f6" alt="总来访" />
 </p>
 
 ## 👋 关于我
@@ -33,6 +33,12 @@
 - 🛠 参与 [dompling/Scripting](https://github.com/dompling/Scripting) 小组件项目
 - 🌱 持续把好用、好看的东西，做成长期可维护的工具
 - 💬 相信「自人间来，总会历经人间事」
+
+<p align="center">
+  <a href="https://t.me/SurgeChannel">
+    <img src="https://img.shields.io/badge/Telegram-%E6%88%91%E7%9A%84%E9%A2%91%E9%81%93-29B6F6?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram 我的频道" />
+  </a>
+</p>
 
 ## 🛠 技术栈
 
