@@ -52,29 +52,29 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=githubdulong&theme=tokyonight" />
-    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=githubdulong&theme=github&bg_color=EAEEF2&border_color=D0D7DE&title_color=24292F&text_color=57606A&icon_color=8B5CF6&chart_color=8B5CF6" alt="Profile Details" />
+    <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=githubdulong&theme=github&bg_color=D0D7DE&border_color=AFB8C1&title_color=24292F&text_color=424A53&icon_color=8B5CF6&chart_color=8B5CF6" alt="Profile Details" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=githubdulong&theme=tokyonight" />
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=githubdulong&theme=github&bg_color=EAEEF2&border_color=D0D7DE&title_color=24292F&text_color=57606A&icon_color=8B5CF6&chart_color=8B5CF6" alt="GitHub Stats" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=githubdulong&theme=github&bg_color=D0D7DE&border_color=AFB8C1&title_color=24292F&text_color=424A53&icon_color=8B5CF6&chart_color=8B5CF6" alt="GitHub Stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=githubdulong&theme=tokyonight&hide_border=true&locale=zh_Hans&date_format=Y.m.d&card_width=340" />
-    <img width="49%" src="https://streak-stats.demolab.com?user=githubdulong&theme=default&hide_border=true&locale=zh_Hans&date_format=Y.m.d&card_width=340&background=EAEEF2&stroke=D0D7DE&ring=8B5CF6&fire=FB8C00&currStreakNum=24292F&sideNums=24292F&currStreakLabel=8B5CF6&sideLabels=57606A&dates=57606A" alt="GitHub Streak" />
+    <img width="49%" src="https://streak-stats.demolab.com?user=githubdulong&theme=default&hide_border=true&locale=zh_Hans&date_format=Y.m.d&card_width=340&background=D0D7DE&stroke=AFB8C1&ring=8B5CF6&fire=FB8C00&currStreakNum=24292F&sideNums=24292F&currStreakLabel=8B5CF6&sideLabels=424A53&dates=424A53" alt="GitHub Streak" />
   </picture>
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=githubdulong&theme=tokyonight" />
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=githubdulong&theme=github&bg_color=EAEEF2&border_color=D0D7DE&title_color=24292F&text_color=57606A&icon_color=8B5CF6&chart_color=8B5CF6" alt="Repos per Language" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=githubdulong&theme=github&bg_color=D0D7DE&border_color=AFB8C1&title_color=24292F&text_color=424A53&icon_color=8B5CF6&chart_color=8B5CF6" alt="Repos per Language" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=githubdulong&theme=tokyonight" />
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=githubdulong&theme=github&bg_color=EAEEF2&border_color=D0D7DE&title_color=24292F&text_color=57606A&icon_color=8B5CF6&chart_color=8B5CF6" alt="Most Commit Language" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=githubdulong&theme=github&bg_color=D0D7DE&border_color=AFB8C1&title_color=24292F&text_color=424A53&icon_color=8B5CF6&chart_color=8B5CF6" alt="Most Commit Language" />
   </picture>
 </p>
 
@@ -84,7 +84,7 @@
   <a href="https://github.com/githubdulong/Script">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=Script&theme=tokyonight&hide_border=true&description_lines_count=2" />
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=Script&theme=default&hide_border=true&description_lines_count=2&bg_color=EAEEF2&title_color=24292F&text_color=57606A&icon_color=8B5CF6" alt="Script" />
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=Script&theme=default&hide_border=true&description_lines_count=2&bg_color=D0D7DE&title_color=24292F&text_color=424A53&icon_color=8B5CF6" alt="Script" />
     </picture>
   </a>
 </p>
@@ -93,7 +93,7 @@
   <a href="https://github.com/dompling/LC-SS-widget-export">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=dompling&repo=LC-SS-widget-export&theme=tokyonight&hide_border=true&description_lines_count=2" />
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=dompling&repo=LC-SS-widget-export&theme=default&hide_border=true&description_lines_count=2&bg_color=EAEEF2&title_color=24292F&text_color=57606A&icon_color=8B5CF6" alt="LC-SS-widget-export" />
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=dompling&repo=LC-SS-widget-export&theme=default&hide_border=true&description_lines_count=2&bg_color=D0D7DE&title_color=24292F&text_color=424A53&icon_color=8B5CF6" alt="LC-SS-widget-export" />
     </picture>
   </a>
 </p>
