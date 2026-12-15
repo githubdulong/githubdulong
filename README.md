@@ -62,8 +62,8 @@
     <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=githubdulong&theme=github&bg_color=D0D7DE&border_color=AFB8C1&title_color=24292F&text_color=424A53&icon_color=8B5CF6&chart_color=8B5CF6" alt="GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=githubdulong&theme=tokyonight&hide_border=true&locale=zh_Hans&date_format=Y.m.d&card_width=340" />
-    <img width="49%" src="https://streak-stats.demolab.com?user=githubdulong&theme=default&hide_border=true&locale=zh_Hans&date_format=Y.m.d&card_width=340&background=D0D7DE&stroke=AFB8C1&ring=8B5CF6&fire=FB8C00&currStreakNum=24292F&sideNums=24292F&currStreakLabel=8B5CF6&sideLabels=424A53&dates=424A53" alt="GitHub Streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=githubdulong&theme=tokyonight&hide_border=true&locale=zh_Hans&date_format=Y.m.d&card_width=340&card_height=200" />
+    <img width="49%" src="https://streak-stats.demolab.com?user=githubdulong&theme=default&hide_border=true&locale=zh_Hans&date_format=Y.m.d&card_width=340&card_height=200&background=D0D7DE&stroke=AFB8C1&ring=8B5CF6&fire=FB8C00&currStreakNum=24292F&sideNums=24292F&currStreakLabel=8B5CF6&sideLabels=424A53&dates=424A53" alt="GitHub Streak" />
   </picture>
 </p>
 
