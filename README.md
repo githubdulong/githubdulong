@@ -20,7 +20,9 @@
 
 - 🧑‍💻 **MuTu** · 喜欢折腾 iOS、自动化脚本与网络工具
 - 🧰 日常写 **JavaScript / TypeScript / Python / Swift**
-- 🚀 维护开源项目 [Script](https://github.com/githubdulong/Script) 与 [iOSHUB](https://github.com/githubdulong/iOSHUB)
+- 🚀 独立维护 [Script](https://github.com/githubdulong/Script)（QuantumultX｜Surge｜Loon）
+- 🧩 共同维护 [LC-SS-widget-export](https://github.com/dompling/LC-SS-widget-export)（LC + LCFloatingMenu）
+- 🛠 参与 [dompling/Scripting](https://github.com/dompling/Scripting) 小组件项目
 - 🌱 持续把好用、好看的东西，做成长期可维护的工具
 - 💬 相信「自人间来，总会历经人间事」
 
@@ -47,7 +49,7 @@
   <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=githubdulong&theme=tokyonight" alt="Most Commit Language" />
 </p>
 
-## 🚀 精选项目
+## 🚀 维护项目
 
 <p align="center">
   <a href="https://github.com/githubdulong/Script">
@@ -56,8 +58,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/githubdulong/iOSHUB">
-    <img width="76%" src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=iOSHUB&theme=tokyonight&hide_border=true&description_lines_count=2" alt="iOSHUB" />
+  <a href="https://github.com/dompling/LC-SS-widget-export">
+    <img width="76%" src="https://github-readme-stats.vercel.app/api/pin/?username=dompling&repo=LC-SS-widget-export&theme=tokyonight&hide_border=true&description_lines_count=2" alt="LC-SS-widget-export" />
   </a>
 </p>
 
