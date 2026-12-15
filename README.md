@@ -37,8 +37,8 @@
 ## 🛠 技术栈
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,python,swift,nodejs,git,githubactions,bash,vscode&theme=dark&v=2" />
-  <img src="https://skillicons.dev/icons?i=js,ts,python,swift,nodejs,git,githubactions,bash,vscode&theme=light" alt="Tech stack" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Cpython%2Cswift%2Cnodejs%2Cgit%2Cgithubactions%2Cbash%2Cvscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=js%2Cts%2Cpython%2Cswift%2Cnodejs%2Cgit%2Cgithubactions%2Cbash%2Cvscode&theme=light" alt="Tech stack" />
 </picture>
 
 ## 📊 GitHub 数据
