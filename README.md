@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=MuTu&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Always%20building%2C%20always%20refining&descAlignY=58&descSize=16" width="100%" alt="MuTu header" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=%E8%87%AA%E4%BA%BA%E9%97%B4%E6%9D%A5%EF%BC%8C%E6%80%BB%E4%BC%9A%E5%8E%86%E7%BB%8F%E4%BA%BA%E9%97%B4%E4%BA%8B;iOS%20%C2%B7%20Surge%20%C2%B7%20Scriptable%20%C2%B7%20Automation;%E6%8A%8A%E5%96%9C%E6%AC%A2%E7%9A%84%E4%BA%8B%EF%BC%8C%E5%81%9A%E5%88%B0%E6%9E%81%E8%87%B4%E3%80%82" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=520&lines=%E8%87%AA%E4%BA%BA%E9%97%B4%E6%9D%A5%EF%BC%8C%E6%80%BB%E4%BC%9A%E5%8E%86%E7%BB%8F%E4%BA%BA%E9%97%B4%E4%BA%8B;iOS%20%C2%B7%20Surge%20%C2%B7%20Scriptable;Code.%20Refine.%20Repeat." alt="Typing SVG" />
 </a>
 
 <br />
@@ -33,27 +33,31 @@
 
 ## 📊 GitHub 数据
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=githubdulong&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=tokyonight" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=githubdulong&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&size_weight=0.5&count_weight=0.5" alt="Top Languages" />
-</div>
-
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=githubdulong&theme=tokyonight&hide_border=true&locale=zh_Hans&date_format=Y.m.d" alt="GitHub Streak" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=githubdulong&theme=tokyonight" alt="Profile Details" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=githubdulong&theme=tokyonight" width="100%" alt="Profile Details" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=githubdulong&theme=tokyonight" alt="GitHub Stats" />
+  <img width="48%" src="https://streak-stats.demolab.com?user=githubdulong&theme=tokyonight&hide_border=true&locale=zh_Hans&date_format=Y.m.d&card_width=340" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=githubdulong&theme=tokyonight" alt="Repos per Language" />
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=githubdulong&theme=tokyonight" alt="Most Commit Language" />
 </p>
 
 ## 🚀 精选项目
 
 <p align="center">
   <a href="https://github.com/githubdulong/Script">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=Script&theme=tokyonight&hide_border=true" height="160" alt="Script" />
+    <img width="76%" src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=Script&theme=tokyonight&hide_border=true&description_lines_count=2" alt="Script" />
   </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/githubdulong/iOSHUB">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=iOSHUB&theme=tokyonight&hide_border=true" height="160" alt="iOSHUB" />
+    <img width="76%" src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=iOSHUB&theme=tokyonight&hide_border=true&description_lines_count=2" alt="iOSHUB" />
   </a>
 </p>
 
