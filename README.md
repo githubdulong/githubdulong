@@ -46,13 +46,13 @@
 </p>
 
 <p align="center">
-  <img width="49.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=githubdulong&theme=tokyonight" alt="GitHub Stats" />
-  <img width="49.5%" src="https://streak-stats.demolab.com?user=githubdulong&theme=tokyonight&hide_border=true&locale=zh_Hans&date_format=Y.m.d&card_width=340" alt="GitHub Streak" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=githubdulong&theme=tokyonight" alt="GitHub Stats" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=githubdulong&theme=tokyonight&hide_border=true&locale=zh_Hans&date_format=Y.m.d&card_width=340" alt="GitHub Streak" />
 </p>
 
 <p align="center">
-  <img width="49.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=githubdulong&theme=tokyonight" alt="Repos per Language" />
-  <img width="49.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=githubdulong&theme=tokyonight" alt="Most Commit Language" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=githubdulong&theme=tokyonight" alt="Repos per Language" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=githubdulong&theme=tokyonight" alt="Most Commit Language" />
 </p>
 
 ## 🚀 维护项目
