@@ -47,6 +47,10 @@
 </p>
 
 <p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=githubdulong&theme=tokyonight" width="100%" alt="Profile Details" />
+</p>
+
+<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=githubdulong&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
 </p>
 
@@ -60,14 +64,6 @@
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=iOSHUB&theme=tokyonight&hide_border=true" height="160" alt="iOSHUB" />
   </a>
 </p>
-
-## 🐍 贡献热力图
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/githubdulong/githubdulong/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/githubdulong/githubdulong/output/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/githubdulong/githubdulong/output/github-snake.svg" width="100%" alt="GitHub Snake" />
-</picture>
 
 <div align="center">
   <sub>✨ Code. Refine. Repeat.</sub>
