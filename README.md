@@ -8,13 +8,19 @@
 
 <br />
 
-<img src="https://komarev.com/ghpvc/?username=githubdulong&label=Profile%20views&color=3b82f6&style=for-the-badge" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/githubdulong?label=Followers&style=for-the-badge&color=8b5cf6" alt="GitHub followers" />
 <img src="https://img.shields.io/badge/Focus-iOS%20%2F%20Automation-0ea5e9?style=for-the-badge" alt="Focus" />
 
 </div>
 
 <br />
+
+## 👀 来访统计
+
+<p align="center">
+  <img src="https://abacus.jasoncameron.dev/hit/githubdulong/profile-views-today/shield?style=for-the-badge&bgcolor=0ea5e9&textcolor=fff&text=%E4%BB%8A%E6%97%A5%E6%9D%A5%E8%AE%BF" alt="今日来访" />
+  <img src="https://abacus.jasoncameron.dev/hit/githubdulong/profile-views-total/shield?style=for-the-badge&bgcolor=3b82f6&textcolor=fff&text=%E6%80%BB%E6%9D%A5%E8%AE%BF" alt="总来访" />
+</p>
 
 ## 👋 关于我
 
