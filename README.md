@@ -13,6 +13,8 @@
 
 </div>
 
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
+
 <br />
 
 ## 👀 来访统计
