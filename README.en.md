@@ -29,7 +29,7 @@
 ## 🛠 Tech Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,python,swift,nodejs,git,githubactions,bash,vscode&theme=dark" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,python,swift,nodejs,git,githubactions,bash,vscode&theme=dark&v=2" />
   <img src="https://skillicons.dev/icons?i=js,ts,python,swift,nodejs,git,githubactions,bash,vscode&theme=light" alt="Tech stack" />
 </picture>
 
