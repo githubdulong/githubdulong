@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/header.gif" width="100%" alt="MuTu animated header" />
+  <img src="assets/header.png" width="100%" alt="MuTu header" />
 </div>
 
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
