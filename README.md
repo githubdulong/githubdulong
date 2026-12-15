@@ -20,8 +20,8 @@
 ## 👀 来访统计
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=githubdulong&label=%E4%BB%8A%E6%97%A5&style=for-the-badge&color=0ea5e9" alt="今日来访" />
-  <img src="https://komarev.com/ghpvc/?username=githubdulong&label=%E7%B4%AF%E8%AE%A1&style=for-the-badge&color=3b82f6" alt="总来访" />
+  <img src="https://komarev.com/ghpvc/?username=githubdulong&label=%20%E4%BB%8A%E6%97%A5%20&style=for-the-badge&color=0ea5e9" alt="今日来访" />
+  <img src="https://komarev.com/ghpvc/?username=githubdulong&label=%20%E7%B4%AF%E8%AE%A1%20&style=for-the-badge&color=3b82f6" alt="总来访" />
 </p>
 
 ## 👋 关于我
