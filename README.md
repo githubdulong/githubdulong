@@ -53,13 +53,13 @@
 
 <p align="center">
   <a href="https://github.com/githubdulong/Script">
-    <img width="76%" src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=Script&theme=tokyonight&hide_border=true&description_lines_count=2" alt="Script" />
+    <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=Script&theme=tokyonight&hide_border=true&description_lines_count=2" alt="Script" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/dompling/LC-SS-widget-export">
-    <img width="76%" src="https://github-readme-stats.vercel.app/api/pin/?username=dompling&repo=LC-SS-widget-export&theme=tokyonight&hide_border=true&description_lines_count=2" alt="LC-SS-widget-export" />
+    <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=dompling&repo=LC-SS-widget-export&theme=tokyonight&hide_border=true&description_lines_count=2" alt="LC-SS-widget-export" />
   </a>
 </p>
 
