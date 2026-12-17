@@ -26,12 +26,6 @@
 - 🌱 Turning useful, good-looking ideas into tools that last
 - 💬 I believe: "From the world we come; through its affairs we pass."
 
-<p align="center">
-  <a href="https://t.me/SurgeChannel">
-    <img src="https://img.shields.io/badge/Telegram-My%20Channel-29B6F6?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram My Channel" />
-  </a>
-</p>
-
 ## 🛠 Tech Stack
 
 <picture>

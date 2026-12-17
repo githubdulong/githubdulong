@@ -34,12 +34,6 @@
 - 🌱 持续把好用、好看的东西，做成长期可维护的工具
 - 💬 相信「自人间来，总会历经人间事」
 
-<p align="center">
-  <a href="https://t.me/SurgeChannel">
-    <img src="https://img.shields.io/badge/Telegram-%E6%88%91%E7%9A%84%E9%A2%91%E9%81%93-29B6F6?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram 我的频道" />
-  </a>
-</p>
-
 ## 🛠 技术栈
 
 <picture>
