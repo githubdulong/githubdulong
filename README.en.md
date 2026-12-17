@@ -82,6 +82,15 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/SirilLM/siri-llm">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=SirilLM&repo=siri-llm&theme=tokyonight&hide_border=true&description_lines_count=2" />
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=SirilLM&repo=siri-llm&theme=default&hide_border=true&description_lines_count=2&bg_color=D0D7DE&title_color=24292F&text_color=424A53&icon_color=8B5CF6" alt="siri-llm" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/dompling/LC-SS-widget-export">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=dompling&repo=LC-SS-widget-export&theme=tokyonight&hide_border=true&description_lines_count=2" />
