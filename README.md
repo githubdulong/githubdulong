@@ -30,6 +30,7 @@
 - 🧰 日常写 **JavaScript / TypeScript / Python / Swift**
 - 🚀 独立维护 [Script](https://github.com/githubdulong/Script)（QuantumultX｜Surge｜Loon）
 - 🧩 共同维护 [LC-SS-widget-export](https://github.com/dompling/LC-SS-widget-export)（LC + LCFloatingMenu）
+- 📦 维护 [LCUpdateChecker](https://github.com/githubdulong/LCUpdateChecker)（LiveContainer 已安装 App 更新检测 / 插件内更新 / 本体自检）
 - 🛠 参与 [dompling/Scripting](https://github.com/dompling/Scripting) 小组件项目
 - 🌱 持续把好用、好看的东西，做成长期可维护的工具
 - 💬 相信「自人间来，总会历经人间事」
@@ -88,6 +89,15 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=SirilLM&repo=siri-llm&theme=tokyonight&hide_border=true&description_lines_count=2&cache_seconds=86400" />
       <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=SirilLM&repo=siri-llm&theme=default&hide_border=true&description_lines_count=2&bg_color=D0D7DE&title_color=24292F&text_color=424A53&icon_color=8B5CF6&cache_seconds=86400" alt="siri-llm" />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/githubdulong/LCUpdateChecker">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=LCUpdateChecker&theme=tokyonight&hide_border=true&description_lines_count=2&cache_seconds=86400" />
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=LCUpdateChecker&theme=default&hide_border=true&description_lines_count=2&bg_color=D0D7DE&title_color=24292F&text_color=424A53&icon_color=8B5CF6&cache_seconds=86400" alt="LCUpdateChecker" />
     </picture>
   </a>
 </p>
