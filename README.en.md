@@ -22,7 +22,7 @@
 - 🧰 I write **JavaScript / TypeScript / Python / Swift** day to day
 - 🚀 Maintainer of [Script](https://github.com/githubdulong/Script) (QuantumultX | Surge | Loon)
 - 🧩 Co-maintainer of [LC-SS-widget-export](https://github.com/dompling/LC-SS-widget-export) (LC + LCFloatingMenu)
-- 📦 Maintainer of [LCUpdateChecker](https://github.com/githubdulong/LCUpdateChecker) (LiveContainer app update detection / in-app updates / desktop pet / Chinese & English UI)
+- 📦 Maintainer of [LCUpdateChecker](https://github.com/githubdulong/LCUpdateChecker): LiveContainer installed-app update checker plugin (AltSource / GitHub / local sources, in-plugin updates, desktop pet)
 - 🛠 Contributor to [dompling/Scripting](https://github.com/dompling/Scripting) widget projects
 - 🌱 Turning useful, good-looking ideas into tools that last
 - 💬 I believe: "From the world we come; through its affairs we pass."

@@ -30,7 +30,7 @@
 - 🧰 日常写 **JavaScript / TypeScript / Python / Swift**
 - 🚀 独立维护 [Script](https://github.com/githubdulong/Script)（QuantumultX｜Surge｜Loon）
 - 🧩 共同维护 [LC-SS-widget-export](https://github.com/dompling/LC-SS-widget-export)（LC + LCFloatingMenu）
-- 📦 维护 [LCUpdateChecker](https://github.com/githubdulong/LCUpdateChecker)（LiveContainer 已安装 App 更新检测 / 插件内更新 / 桌面宠物 / 中英双语）
+- 📦 维护 [LCUpdateChecker](https://github.com/githubdulong/LCUpdateChecker)：LiveContainer 已安装 App 更新检测插件（AltSource / GitHub / 本地源，插件内更新，桌面宠物）
 - 🛠 参与 [dompling/Scripting](https://github.com/dompling/Scripting) 小组件项目
 - 🌱 持续把好用、好看的东西，做成长期可维护的工具
 - 💬 相信「自人间来，总会历经人间事」
