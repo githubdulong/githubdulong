@@ -22,7 +22,7 @@
 - 🧰 I write **JavaScript / TypeScript / Python / Swift** day to day
 - 🚀 Maintainer of [Script](https://github.com/githubdulong/Script) (QuantumultX | Surge | Loon)
 - 🧩 Co-maintainer of [LC-SS-widget-export](https://github.com/dompling/LC-SS-widget-export) (LC + LCFloatingMenu)
-- 📦 Maintainer of [LCUpdateChecker](https://github.com/githubdulong/LCUpdateChecker) (LiveContainer app update detection / in-app updates / self-update)
+- 📦 Maintainer of [LCUpdateChecker](https://github.com/githubdulong/LCUpdateChecker) (LiveContainer app update detection / in-app updates / desktop pet / Chinese & English UI)
 - 🛠 Contributor to [dompling/Scripting](https://github.com/dompling/Scripting) widget projects
 - 🌱 Turning useful, good-looking ideas into tools that last
 - 💬 I believe: "From the world we come; through its affairs we pass."
@@ -70,8 +70,8 @@
 <p align="center">
   <a href="https://github.com/githubdulong/Script">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=Script&theme=tokyonight&hide_border=true&description_lines_count=2&cache_seconds=86400" />
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=Script&theme=default&hide_border=true&description_lines_count=2&bg_color=D0D7DE&title_color=24292F&text_color=424A53&icon_color=8B5CF6&cache_seconds=86400" alt="Script" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=Script&theme=tokyonight&hide_border=true&description_lines_count=2&cache_seconds=21600" />
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=Script&theme=default&hide_border=true&description_lines_count=2&bg_color=D0D7DE&title_color=24292F&text_color=424A53&icon_color=8B5CF6&cache_seconds=21600" alt="Script" />
     </picture>
   </a>
 </p>
@@ -79,8 +79,8 @@
 <p align="center">
   <a href="https://github.com/SirilLM/siri-llm">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=SirilLM&repo=siri-llm&theme=tokyonight&hide_border=true&description_lines_count=2&cache_seconds=86400" />
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=SirilLM&repo=siri-llm&theme=default&hide_border=true&description_lines_count=2&bg_color=D0D7DE&title_color=24292F&text_color=424A53&icon_color=8B5CF6&cache_seconds=86400" alt="siri-llm" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=SirilLM&repo=siri-llm&theme=tokyonight&hide_border=true&description_lines_count=2&cache_seconds=21600" />
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=SirilLM&repo=siri-llm&theme=default&hide_border=true&description_lines_count=2&bg_color=D0D7DE&title_color=24292F&text_color=424A53&icon_color=8B5CF6&cache_seconds=21600" alt="siri-llm" />
     </picture>
   </a>
 </p>
@@ -88,8 +88,8 @@
 <p align="center">
   <a href="https://github.com/githubdulong/LCUpdateChecker">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=LCUpdateChecker&theme=tokyonight&hide_border=true&description_lines_count=2&cache_seconds=86400" />
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=LCUpdateChecker&theme=default&hide_border=true&description_lines_count=2&bg_color=D0D7DE&title_color=24292F&text_color=424A53&icon_color=8B5CF6&cache_seconds=86400" alt="LCUpdateChecker" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=LCUpdateChecker&theme=tokyonight&hide_border=true&description_lines_count=2&cache_seconds=21600" />
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=githubdulong&repo=LCUpdateChecker&theme=default&hide_border=true&description_lines_count=2&bg_color=D0D7DE&title_color=24292F&text_color=424A53&icon_color=8B5CF6&cache_seconds=21600" alt="LCUpdateChecker" />
     </picture>
   </a>
 </p>
@@ -97,8 +97,8 @@
 <p align="center">
   <a href="https://github.com/dompling/LC-SS-widget-export">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=dompling&repo=LC-SS-widget-export&theme=tokyonight&hide_border=true&description_lines_count=2&cache_seconds=86400" />
-      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=dompling&repo=LC-SS-widget-export&theme=default&hide_border=true&description_lines_count=2&bg_color=D0D7DE&title_color=24292F&text_color=424A53&icon_color=8B5CF6&cache_seconds=86400" alt="LC-SS-widget-export" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=dompling&repo=LC-SS-widget-export&theme=tokyonight&hide_border=true&description_lines_count=2&cache_seconds=21600" />
+      <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=dompling&repo=LC-SS-widget-export&theme=default&hide_border=true&description_lines_count=2&bg_color=D0D7DE&title_color=24292F&text_color=424A53&icon_color=8B5CF6&cache_seconds=21600" alt="LC-SS-widget-export" />
     </picture>
   </a>
 </p>
