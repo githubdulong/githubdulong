@@ -33,7 +33,6 @@
 - 📦 维护 [LCUpdateChecker](https://github.com/githubdulong/LCUpdateChecker)：LiveContainer 已安装 App 更新检测插件（AltSource / GitHub / 本地源，插件内更新，桌面宠物）
 - 🛡️ 维护 [Unlimit3](https://github.com/githubdulong/bypass3)：解除免费 ID 侧载 3 App 限制（iOS 内核利用，双语 UI）
 - 🧮 维护 [LCGrid](https://github.com/githubdulong/LCGrid)：LiveContainer App 网格排列插件（1-6 列、杀后台秒加载、原生式搜索）
-- 📲 复刻维护 [SideRelay](https://github.com/githubdulong/SideRelay)：中文本地化版（保留上游历史与 GPL-3.0）
 - 🎛 维护 Muse 系面板：[AI-Team-Office](https://github.com/githubdulong/AI-Team-Office-Muse)｜[WorkBuddy-Panel](https://github.com/githubdulong/WorkBuddy-Panel-Muse)｜[Usage-Billing](https://github.com/githubdulong/Usage-Billing-Muse)｜[GitHub-Build-Progress](https://github.com/githubdulong/GitHub-Build-Progress-Muse)（液态玻璃 UI，中英双语）
 - 🛠 参与 [dompling/Scripting](https://github.com/dompling/Scripting) 小组件项目
 - 🌱 持续把好用、好看的东西，做成长期可维护的工具
