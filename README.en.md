@@ -23,9 +23,9 @@
 - 🚀 Maintainer of [Script](https://github.com/githubdulong/Script) (QuantumultX | Surge | Loon)
 - 🧩 Co-maintainer of [LC-SS-widget-export](https://github.com/dompling/LC-SS-widget-export) (LC + LCFloatingMenu)
 - 📦 Maintainer of [LCUpdateChecker](https://github.com/githubdulong/LCUpdateChecker): LiveContainer installed-app update checker plugin (AltSource / GitHub / local sources, in-plugin updates, desktop pet)
-- 🛡️ Maintainer of [Unlimit3](https://github.com/githubdulong/bypass3): removes the free-Apple-ID 3-app sideload limit (iOS kernel exploit, bilingual UI)
+- 🛡️ Maintainer of [Unlimit3](https://github.com/githubdulong/bypass3): removes the free-Apple-ID 3-app sideload limit
 - 🧮 Maintainer of [LCGrid](https://github.com/githubdulong/LCGrid): LiveContainer app grid layout plugin (1-6 columns, instant resume, native-style search)
-- 🎛 Maintainer of the Muse panels: [AI-Team-Office](https://github.com/githubdulong/AI-Team-Office-Muse) | [WorkBuddy-Panel](https://github.com/githubdulong/WorkBuddy-Panel-Muse) | [Usage-Billing](https://github.com/githubdulong/Usage-Billing-Muse) | [GitHub-Build-Progress](https://github.com/githubdulong/GitHub-Build-Progress-Muse) (liquid-glass UI, bilingual)
+- 🎛 Maintainer of the Muse panels: [AI-Team-Office](https://github.com/githubdulong/AI-Team-Office-Muse) | [WorkBuddy-Panel](https://github.com/githubdulong/WorkBuddy-Panel-Muse) | [Usage-Billing](https://github.com/githubdulong/Usage-Billing-Muse) | [GitHub-Build-Progress](https://github.com/githubdulong/GitHub-Build-Progress-Muse)
 - 🛠 Contributor to [dompling/Scripting](https://github.com/dompling/Scripting) widget projects
 - 🌱 Turning useful, good-looking ideas into tools that last
 - 💬 I believe: "From the world we come; through its affairs we pass."
